@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "build/electron",
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "lib": [
+      "ES2023",
+      "DOM"
+    ],
+    "esModuleInterop": true,
+    "strict": true
+  },
+  "include": ["electron/**/*"]
+}
